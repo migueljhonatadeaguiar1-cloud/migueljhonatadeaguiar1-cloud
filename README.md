@@ -26,10 +26,10 @@ Este perfil reúne projetos e experimentos que exploram IA aplicada, automação
 
 ## Projetos em destaque
 
-### [JARVIS V8](https://github.com/migueljhonatadeaguiar1-cloud/jarvis)
+### [JARVIS 2.0.6](https://github.com/migueljhonatadeaguiar1-cloud/jarvis)
 Assistente pessoal local para Windows, com interface web, múltiplos provedores de IA, ações controladas e integração móvel via ESP32.
 
-**Destaque:** [ver lançamento V8](https://github.com/migueljhonatadeaguiar1-cloud/jarvis/releases/tag/v8.0.0) · Node.js · JavaScript · ESP32
+**Destaque:** [ver lançamento 2.0.6](https://github.com/migueljhonatadeaguiar1-cloud/jarvis/releases/tag/v2.0.6) · Node.js · JavaScript · ESP32
 
 ### [M-Search+](https://github.com/migueljhonatadeaguiar1-cloud/msearch-plus)
 Ferramenta de busca local e offline, com rastreador, índice SQLite e ranking BM25F — sem depender de APIs de busca de terceiros.
